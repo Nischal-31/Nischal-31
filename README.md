@@ -111,17 +111,6 @@
   <a href="https://aws.amazon.com/cloudwatch/"><img src="https://cdn.worldvectorlogo.com/logos/aws-cloudwatch.svg" alt="AWS CloudWatch" width="40" height="40"/></a>
 </p>
 
----
-
-<h3 align="left">📈 GitHub Statistics</h3>
-
-<p>
-  <img src="https://img.shields.io/github/followers/Nischal-31?style=for-the-badge&logo=github" alt="GitHub followers"/>
-  <img src="https://img.shields.io/github/languages/count/Nischal-31/Nischal-31?style=for-the-badge" alt="Languages"/>
-</p>
-
----
-
 <p align="center">
   <strong>Building secure infrastructure. Automating everything. Engineering for reliability.</strong>
 </p>
