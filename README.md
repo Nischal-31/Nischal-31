@@ -38,7 +38,7 @@
 
 <h4>☁️ Cloud Platforms</h4>
 <p>
-  <a href="https://aws.amazon.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/></a>
+  <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" height="32"/></a>
   <a href="https://cloud.google.com/"><img src="https://cdn.simpleicons.org/googlecloud" alt="Google Cloud" width="40" height="40"/></a>
 </p>
 
@@ -73,35 +73,35 @@
 
 <h4>🛡️ DevSecOps & Application Security</h4>
 <p>
-  <a href="https://semgrep.dev/"><img src="https://cdn.simpleicons.org/semgrep" alt="Semgrep" width="40" height="40"/></a>
-  <a href="https://trivy.dev/"><img src="https://cdn.simpleicons.org/aquasecurity" alt="Trivy" width="40" height="40"/></a>
-  <a href="https://gitleaks.io/"><img src="https://cdn.simpleicons.org/git" alt="Gitleaks" width="40" height="40"/></a>
-  <a href="https://www.zaproxy.org/"><img src="https://cdn.simpleicons.org/owasp" alt="OWASP ZAP" width="40" height="40"/></a>
-  <a href="https://www.checkov.io/"><img src="https://cdn.simpleicons.org/bridgecrew" alt="Checkov" width="40" height="40"/></a>
-  <a href="https://www.sonarsource.com/products/sonarqube/"><img src="https://cdn.simpleicons.org/sonarqube" alt="SonarQube" width="40" height="40"/></a>
+  <a href="https://semgrep.dev/"><img src="https://img.shields.io/badge/Semgrep-1B2B34?style=for-the-badge" alt="Semgrep"/></a>
+  <a href="https://trivy.dev/"><img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge" alt="Trivy"/></a>
+  <a href="https://gitleaks.io/"><img src="https://img.shields.io/badge/Gitleaks-F05032?style=for-the-badge" alt="Gitleaks"/></a>
+  <a href="https://www.zaproxy.org/"><img src="https://img.shields.io/badge/OWASP_ZAP-000000?style=for-the-badge" alt="OWASP ZAP"/></a>
+  <a href="https://www.checkov.io/"><img src="https://img.shields.io/badge/Checkov-5C4EE5?style=for-the-badge" alt="Checkov"/></a>
+  <a href="https://www.sonarsource.com/products/sonarqube/"><img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge" alt="SonarQube"/></a>
 </p>
 
 <h4>🔐 Software Supply Chain Security</h4>
 <p>
-  <a href="https://github.com/anchore/syft"><img src="https://cdn.simpleicons.org/anchore" alt="Syft / Anchore" width="40" height="40"/></a>
-  <a href="https://www.sigstore.dev/"><img src="https://cdn.simpleicons.org/sigstore" alt="Sigstore / Cosign" width="40" height="40"/></a>
-  <a href="https://dependencytrack.org/"><img src="https://cdn.simpleicons.org/owasp" alt="Dependency-Track" width="40" height="40"/></a>
+  <a href="https://github.com/anchore/syft"><img src="https://img.shields.io/badge/Syft-0E7C86?style=for-the-badge" alt="Syft"/></a>
+  <a href="https://www.sigstore.dev/"><img src="https://img.shields.io/badge/Sigstore_Cosign-2E3A59?style=for-the-badge" alt="Sigstore Cosign"/></a>
+  <a href="https://dependencytrack.org/"><img src="https://img.shields.io/badge/Dependency_Track-000000?style=for-the-badge" alt="Dependency-Track"/></a>
 </p>
 
 <h4>☸️ Kubernetes & Runtime Security</h4>
 <p>
-  <a href="https://falco.org/"><img src="https://cdn.simpleicons.org/falco" alt="Falco" width="40" height="40"/></a>
-  <a href="https://kyverno.io/"><img src="https://cdn.simpleicons.org/kyverno" alt="Kyverno" width="40" height="40"/></a>
-  <a href="https://cilium.io/"><img src="https://cdn.simpleicons.org/cilium" alt="Cilium" width="40" height="40"/></a>
-  <a href="https://www.vaultproject.io/"><img src="https://cdn.simpleicons.org/vault" alt="HashiCorp Vault" width="40" height="40"/></a>
+  <a href="https://falco.org/"><img src="https://img.shields.io/badge/Falco-00AEC7?style=for-the-badge" alt="Falco"/></a>
+  <a href="https://kyverno.io/"><img src="https://img.shields.io/badge/Kyverno-FF9900?style=for-the-badge" alt="Kyverno"/></a>
+  <a href="https://cilium.io/"><img src="https://img.shields.io/badge/Cilium-F8C517?style=for-the-badge" alt="Cilium"/></a>
+  <a href="https://www.vaultproject.io/"><img src="https://img.shields.io/badge/Vault-FFEC6E?style=for-the-badge" alt="HashiCorp Vault"/></a>
 </p>
 
 <h4>☁️ Cloud Security & Compliance</h4>
 <p>
-  <a href="https://aws.amazon.com/guardduty/"><img src="https://cdn.simpleicons.org/amazonaws" alt="AWS GuardDuty" width="40" height="40"/></a>
-  <a href="https://aws.amazon.com/security-hub/"><img src="https://cdn.simpleicons.org/amazonaws" alt="AWS Security Hub" width="40" height="40"/></a>
-  <a href="https://prowler.com/"><img src="https://cdn.simpleicons.org/prowler" alt="Prowler" width="40" height="40"/></a>
-  <a href="https://www.openpolicyagent.org/"><img src="https://cdn.simpleicons.org/openpolicyagent" alt="Open Policy Agent" width="40" height="40"/></a>
+  <a href="https://aws.amazon.com/guardduty/"><img src="https://img.shields.io/badge/AWS_GuardDuty-DD344C?style=for-the-badge" alt="AWS GuardDuty"/></a>
+  <a href="https://aws.amazon.com/security-hub/"><img src="https://img.shields.io/badge/AWS_Security_Hub-DD344C?style=for-the-badge" alt="AWS Security Hub"/></a>
+  <a href="https://prowler.com/"><img src="https://img.shields.io/badge/Prowler-6E3FF3?style=for-the-badge" alt="Prowler"/></a>
+  <a href="https://www.openpolicyagent.org/"><img src="https://img.shields.io/badge/Open_Policy_Agent-7D9199?style=for-the-badge" alt="Open Policy Agent"/></a>
 </p>
 
 <h4>📊 Monitoring & Observability</h4>
@@ -116,11 +116,8 @@
 <h3 align="left">📈 GitHub Statistics</h3>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Nischal-31&show_icons=true&locale=en" alt="Nischal's GitHub statistics"/>
-</p>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Nischal-31&show_icons=true&locale=en&layout=compact" alt="Nischal's most used languages"/>
+  <img src="https://img.shields.io/github/followers/Nischal-31?style=for-the-badge&logo=github" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/languages/count/Nischal-31/Nischal-31?style=for-the-badge" alt="Languages"/>
 </p>
 
 ---
