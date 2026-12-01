@@ -12,7 +12,6 @@
 
 - 🔭 Currently building **Cloud Infrastructure, Secure CI/CD Pipelines, Kubernetes Platforms, and Infrastructure Automation**.
 - 🌱 Learning and working with **AWS, Linux, Docker, Kubernetes, Terraform, Ansible, DevSecOps, and Cloud Security**.
-- 🛡️ Interested in **Software Supply Chain Security, Kubernetes Security, Cloud Security, and Zero-Trust Architecture**.
 - 👯 Looking to collaborate on **DevOps, DevSecOps, Cloud-Native Security, and Infrastructure Automation**.
 - 👨‍💻 Portfolio: [www.nischalmoktan.com.np](https://www.nischalmoktan.com.np/)
 - 💬 Ask me about **Linux, AWS, Docker, Kubernetes, Terraform, Ansible, Git, GitHub Actions, Jenkins, CI/CD, Infrastructure as Code, and Cloud Security**.
